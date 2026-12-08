@@ -31,21 +31,21 @@
 		<dc:title id="title">John Silence Stories</dc:title>
 		<meta property="file-as" refines="#title">John Silence Stories</meta>
 		<dc:subject id="subject-1">Horror tales, English</dc:subject>
-		<dc:subject id="subject-2">Supernatural--Fiction</dc:subject>
-		<dc:subject id="subject-3">Ghost stories, English</dc:subject>
-		<dc:subject id="subject-4">Silence, John (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-5">Paranormal fiction, English</dc:subject>
-		<dc:subject id="subject-6">Psychics--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062088</meta>
+		<dc:subject id="subject-2">Supernatural--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85130630</meta>
+		<dc:subject id="subject-3">Ghost stories, English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85054816</meta>
+		<dc:subject id="subject-4">Silence, John (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh97006398</meta>
+		<dc:subject id="subject-5">Paranormal fiction, English</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh98005120</meta>
+		<dc:subject id="subject-6">Psychics--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008109492</meta>
 		<meta property="schema:genre">Horror</meta>
